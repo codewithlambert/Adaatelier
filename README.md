@@ -4,8 +4,6 @@ Storefront for **Ada Atelier**, a fashion and bag brand. Customers can browse ba
 
 **Live:** [adaatelier.vercel.app](https://adaatelier.vercel.app)
 
-> The staff back office (orders, stock, customers, point of sale) is a separate private app. Read the case study at [lambert-s-portfolio.vercel.app/work/ada-atelier](https://lambert-s-portfolio.vercel.app/work/ada-atelier).
-
 ## Features
 
 - Shop with product pages, colour swatches and reviews
@@ -46,7 +44,6 @@ npm run dev
 |----------|----------|
 | `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` | Supabase connection (public keys only) |
 | `VITE_SITE_URL` | Public address of the shop, used for share images |
-| `VITE_ADMIN_URL` | Optional "See the admin" link in the footer |
 
 The payment and email secrets live in `supabase/functions/.env`, never in the frontend. See `supabase/functions/.env.example` for what's needed.
 
